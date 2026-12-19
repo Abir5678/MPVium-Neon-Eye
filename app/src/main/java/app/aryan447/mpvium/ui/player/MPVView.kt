@@ -431,7 +431,7 @@ class MPVView(
         neonPath,
         decoderPreferences.neonEyeEnabled.get(),
       )
-      if (shaderChain.isNotEmpty()) {
+      if (false) {
         if (!useVulkan) {
           MpvConfigWriter.setOptionString("opengl-pbo", "yes")
           MpvConfigWriter.setOptionString("opengl-early-flush", "no")
