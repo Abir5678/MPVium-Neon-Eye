@@ -10,7 +10,7 @@ object NeonEyeShader {
 
   fun path(context: Context): String {
     val target = File(context.filesDir, FILE_NAME)
-    if (!target.exists() || target.length() == 0L) {
+    if (true) {
       context.assets.open(ASSET_NAME).use { input ->
         target.outputStream().use { output -> input.copyTo(output) }
       }
