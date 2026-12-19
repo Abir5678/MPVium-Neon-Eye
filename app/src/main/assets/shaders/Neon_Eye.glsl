@@ -8,7 +8,7 @@
 #define CONTRAST 1.10
 
 vec3 sample_rgb(vec2 p) {
-    return texture(HOOKED, p).rgb;
+    return HOOKED_tex(p).rgb;
 }
 
 vec4 hook() {
